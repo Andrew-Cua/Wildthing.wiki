@@ -1,4 +1,12 @@
-# Wildthing Wiki 
+
+<p align="center">
+  <a href="https://interactfirst.org/">
+    <img src="https://interactfirst.org/wp-content/uploads/2019/05/Interact-FIRST-Web-Logo-Horizontal-Color.png" alt="Interact FIRST Alliance logo" />
+  </a>
+</p>
+<h3 align="center"> Powerwheels Wildthing</h3>
+
+## Overview
 
 
 ## Important Links
